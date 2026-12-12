@@ -1,0 +1,11 @@
+{
+  "autoload": {
+    "psr-4": {
+      "TrainerTheFinals": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.1"
+  },
+  "rev": "7h3v-44e7"
+}
