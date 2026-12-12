@@ -1,0 +1,8 @@
+# eqau-7da555
+*.tsbuildinfo
+composer.lock
+*.luac
+luac.out
+Thumbs.db
+node_modules/
+# hzpr-75d2
